@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iflah Tahreem - Front End Developer</title>
+  
+  <style>
+    /* General Styles */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f0f4f8; /* Light gray-blue background */
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 20px;
+      text-align: center;
+    }
+
+    /* Header Section */
+    .header {
+      background-color: #4CAF50; /* Green header */
+      color: white;
+      padding: 40px 20px;
+      border-bottom: 5px solid #388E3C;
+      border-radius: 0 0 10px 10px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .profile-picture {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 5px solid white;
+      margin-bottom: 20px;
+      object-fit: cover;
+    }
+
+    .header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+
+    .header p {
+      font-size: 1.2em;
+    }
+
+    /* Main Content Sections */
+    .section {
+      background-color: #fff;
+      margin: 20px 0;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    }
+
+    .section h2 {
+      color: #4CAF50;
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+      font-size: 2em;
+    }
+
+    /* Skills Section */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 20px;
+    }
+
+    .skill-item {
+      background-color: #e8f5e9; /* Light green background */
+      padding: 15px;
+      border-radius: 5px;
+      transition: transform 0.3s ease;
+    }
+
+    .skill-item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Projects Section */
+    .project-card {
+      border: 1px solid #ddd;
+      padding: 15px;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      text-align: left;
+    }
+
+    /* Contact Section */
+    .contact-info a {
+      color: #4CAF50;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .contact-info a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header Section -->
+  <div class="header">
+    <img src="your-photo.png" alt="Profile Picture" class="profile-picture">
+    <h1>Iflah Tahreem</h1>
+    <p>Front End Developer</p>
+    <p>Crafting beautiful and functional web experiences.</p>
+  </div>
+
+  <div class="container">
+    
+    <!-- About Me Section -->
+    <div id="about" class="section">
+      <h2>About Me</h2>
+      <p>
+        I am a passionate and results-driven Front End Developer with experience in building responsive and 
+        user-friendly websites. I enjoy bringing ideas to life through code and have a strong understanding of 
+        modern web development technologies. My goal is to create seamless, engaging, and innovative web experiences.
+      </p>
+    </div>
+
+    <!-- Skills Section -->
+    <div id="skills" class="section">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-item">HTML5</div>
+        <div class="skill-item">CSS3</div>
+        <div class="skill-item">JavaScript (ES6+)</div>
+        <div class="skill-item">React.js</div>
+        <div class="skill-item">Vue.js</div>
+        <div class="skill-item">Responsive Design</div>
+        <div class="skill-item">Git & GitHub</div>
+        <div class="skill-item">Sass/Less</div>
+        <div class="skill-item">Bootstrap</div>
+        <div class="skill-item">Tailwind CSS</div>
+        <div class="skill-item">Figma</div>
+        <div class="skill-item">UI/UX Design Principles</div>
+      </div>
+    </div>
+
+    <!-- Projects Section -->
+    <div id="projects" class="section">
+      <h2>Projects</h2>
+      
+      <!-- Portfolio Project -->
+      <div class="project-card">
+        <h3>My Portfolio Website</h3>
+        <p>
+          This is my personal portfolio website created using HTML, CSS, and JavaScript. 
+          It showcases my skills, projects, and contact details in a clean, responsive, and professional layout.
+          <br><strong>Technologies Used:</strong> HTML, CSS, JavaScript
+        </p>
+      </div>
+
+      <div class="project-card">
+        <h3>Project Title 2</h3>
+        <p>
+          Another project description. Highlight the problem you solved and the technical challenges you overcame. 
+          Link to the live demo or GitHub repository.
+        </p>
+      </div>
+    </div>
+
+    <!-- Contact Section -->
+    <div id="contact" class="section">
+      <h2>Contact</h2>
+      <div class="contact-info">
+        <p>Email: <a href="mailto:tahreemiflah@gmail.com">tahreemiflah@gmail.com</a></p>
+        <p>Phone: <a href="tel:+919487867096">9487867096</a></p>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    // JavaScript for Frontend Portfolio
+    document.addEventListener('DOMContentLoaded', () => {
+      console.log("Portfolio loaded successfully!");
+
+      // Smooth scrolling when clicking on links
+      const links = document.querySelectorAll('a[href^="#"]');
+      links.forEach(link => {
+        link.addEventListener('click', (e) => {
+          e.preventDefault();
+          document.querySelector(link.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+          });
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
